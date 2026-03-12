@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.625rem;
+    --background: 0.98 0.015 85;
+    --foreground: 0.2 0.04 45;
+    --card: 1 0.01 80;
+    --card-foreground: 0.2 0.04 45;
+    --popover: 1 0.01 80;
+    --popover-foreground: 0.2 0.04 45;
+    --primary: 0.55 0.18 48;
+    --primary-foreground: 0.98 0.01 85;
+    --secondary: 0.93 0.04 80;
+    --secondary-foreground: 0.35 0.08 45;
+    --muted: 0.93 0.03 75;
+    --muted-foreground: 0.5 0.06 50;
+    --accent: 0.88 0.08 75;
+    --accent-foreground: 0.3 0.08 45;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.88 0.04 75;
+    --input: 0.88 0.04 75;
+    --ring: 0.55 0.18 48;
+    --chart-1: 0.65 0.22 48;
+    --chart-2: 0.6 0.15 30;
+    --chart-3: 0.5 0.12 60;
+    --chart-4: 0.75 0.18 80;
+    --chart-5: 0.7 0.2 35;
+    --sidebar: 0.22 0.06 40;
+    --sidebar-foreground: 0.95 0.02 80;
+    --sidebar-primary: 0.65 0.2 50;
+    --sidebar-primary-foreground: 0.98 0.01 85;
+    --sidebar-accent: 0.32 0.08 40;
+    --sidebar-accent-foreground: 0.95 0.02 80;
+    --sidebar-border: 0.35 0.08 40;
+    --sidebar-ring: 0.55 0.18 48;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Georgia', serif;
+  }
+}
+
+.mill-gradient {
+  background: linear-gradient(135deg, oklch(0.65 0.18 50), oklch(0.45 0.15 40));
+}
+
+.hero-overlay {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.6) 100%);
+}
